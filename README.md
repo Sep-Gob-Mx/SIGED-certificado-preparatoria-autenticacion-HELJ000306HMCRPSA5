@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-HELJ000306HMCRPSA5
+HELJ000306HMCRPSA5
